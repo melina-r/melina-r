@@ -2,23 +2,11 @@
 
 <img src="assets/banner.jpg" width="100%" alt="Banner" />
 
-<br><br>
-
-<a href="https://www.linkedin.com/in/melina-retamozo-256904237">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" />
-</a>
-<a href="mailto:retamozomelina0@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=79c0ff" alt="Email" />
-</a>
-<a href="https://github.com/melina-r">
-  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=79c0ff" alt="GitHub" />
-</a>
+<a href="https://www.linkedin.com/in/melina-retamozo-256904237"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:retamozomelina0@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=79c0ff" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/melina-r"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=79c0ff" alt="GitHub" /></a>
 
 </div>
 
-<br>
-
-## Acerca de mí
+<img src="assets/image.png" width="100%" alt="Banner" />
 
 <img align="right" src="assets/about.jpg" width="190" alt="About" />
 
@@ -27,13 +15,8 @@
 Estudiante de Ingeniería en Informática (UBA) y ayudante de cátedra en FIUBA. Me interesan los sistemas distribuidos, el desarrollo backend y el software confiable.
 
 Actualmente estoy desarrollando una herramienta web interactiva para visualizar *ownership* y *borrowing* en Rust: [**rusttutor.com**](https://rusttutor.com).
-
-<br clear="right"/>
-
-<br>
-
-## Proyectos destacados
-
+<img src="assets/image.png" width="100%" alt="Banner" />
+<br><br>
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -71,9 +54,7 @@ Actualmente estoy desarrollando una herramienta web interactiva para visualizar 
   </tr>
 </table>
 
-<br>
-
-## Stack
+<img src="assets/image.png" width="100%" alt="Banner" />
 
 <div align="center">
 
